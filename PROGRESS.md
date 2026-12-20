@@ -47,6 +47,11 @@ Newest session first. Update at the end of every session.
 - Created this file and `CLAUDE.md`.
 - Started dev server (`npm run dev`, http://127.0.0.1:5173); all modules and icons serve with HTTP 200.
 - Code review of App, FreeCanvas, SimplePalette; findings listed under "Review findings".
+- Fixed all tsc errors (widened `MusicalElement.value` to include `string`, removed unused vars/imports). `npm run build` and 17/17 tests pass.
+- `git init` (branch main), ignored `.claude/settings.local.json`, initial commit `5f16705`.
+- Pushed `main` to https://github.com/yotamlevinsky/SongTimeLine (public).
+- Deployed to Vercel: https://songtimeline.vercel.app (project `songtimeline`, linked to the GitHub repo, so pushes to `main` redeploy).
+- Note: `vercel curl` created a Protection Bypass for Automation secret on the project; revoke in Vercel settings if unwanted.
 
 ### 2026-12-10
 - Added SVG assets: `public/objects/<category>/<value>.svg` (38) and `public/categories/*.svg` (6).
